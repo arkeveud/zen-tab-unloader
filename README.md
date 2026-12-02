@@ -16,9 +16,10 @@ Both shortcuts are configurable in the mod's settings.
 Requires Zen Browser with Sine, and Sine's unofficial-JS setting turned on
 (`sine.allow-unsafe-js` in `about:config`). Without it the script never loads.
 
-**From this repo:** in Zen, open Sine's settings, paste
-`https://github.com/arkeveud/zen-tab-unloader` into the install box, then
-restart Zen.
+**From this repo:** in Zen, open Sine's settings, paste `arkeveud/zen-tab-unloader` into the install box, then
+restart Zen. 
+If it rejects that, use the full URL:
+`https://github.com/arkeveud/zen-tab-unloader`
 
 **Manually:**
 
