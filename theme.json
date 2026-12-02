@@ -1,0 +1,16 @@
+{
+  "id": "zen-tab-unloader",
+  "name": "Zen Tab Unloader",
+  "description": "Keyboard shortcuts to manually unload tabs: the current tab, or every tab except the one you're on.",
+  "author": "arkeveud",
+  "version": "1.0.0",
+  "homepage": "arkeveud/zen-tab-unloader",
+  "scripts": {
+    "zen-tab-unloader.uc.js": {
+      "include": ["chrome://browser/content/browser.xhtml"],
+      "loadOrder": 1
+    }
+  },
+  "preferences": "preferences.json",
+  "supportsUnload": true
+}

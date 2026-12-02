@@ -1,0 +1,44 @@
+[
+  {
+    "property": "mod.zen-tab-unloader.shortcut_unload",
+    "label": "Shortcut: unload current tab (e.g. Alt+Shift+U, Accel+Shift+K)",
+    "type": "string",
+    "defaultValue": "Alt+Shift+U"
+  },
+  {
+    "property": "mod.zen-tab-unloader.enable_unload_others",
+    "label": "Enable the 'unload all other tabs' shortcut",
+    "type": "checkbox",
+    "defaultValue": true
+  },
+  {
+    "property": "mod.zen-tab-unloader.shortcut_unload_others",
+    "label": "Shortcut: unload all tabs except the current one",
+    "type": "string",
+    "defaultValue": "Alt+Shift+O"
+  },
+  {
+    "property": "mod.zen-tab-unloader.others_current_space_only",
+    "label": "'Unload all others' only affects the current Space (essentials included)",
+    "type": "checkbox",
+    "defaultValue": false
+  },
+  {
+    "property": "mod.zen-tab-unloader.skip_playing_media",
+    "label": "'Unload all others' skips tabs that are playing sound",
+    "type": "checkbox",
+    "defaultValue": false
+  },
+  {
+    "property": "mod.zen-tab-unloader.fade_unloaded",
+    "label": "Fade unloaded tabs (same look as the native Unload Tab)",
+    "type": "checkbox",
+    "defaultValue": true
+  },
+  {
+    "property": "mod.zen-tab-unloader.debug",
+    "label": "Log to the Browser Console (Ctrl+Shift+J)",
+    "type": "checkbox",
+    "defaultValue": false
+  }
+]
